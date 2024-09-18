@@ -1,3 +1,5 @@
+Reading Reflection
+
 Undoubtedly, we are now living in a virtual reality world—not just in terms of virtual reality technology or headsets, but in a world filled with digital content and artifacts. Furthermore, behind most of these artifacts and digital content are coding, algorithms, data structures, and logic. The simplest answer to why I want to learn programming is that I aspire to understand the world and this era, to realize how these systems work, what impacts they have, and what the future holds. 
 
 
