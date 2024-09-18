@@ -1,3 +1,5 @@
+# ## Generator：Trajectory of Light Box
+
 This generator has two states:
 
 * Initial State: When nothing is pressed, the box appears vague and soft, like fog or a shadow. You can move the mouse to simulate light direction, affecting the appearance of the box.
@@ -10,3 +12,7 @@ p5.js link: [Generator_TC](https://editor.p5js.org/DazaiStudio/full/x3nEFf6sS)
 
 ![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/generator_grid1.png)
 ![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/generator_grid2.png)
+
+## Play with the lighting
+![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/playwithlight_1.png)
+![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/playwithlight_2.png)
