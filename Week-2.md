@@ -1,4 +1,4 @@
-# Generator：Trajectory of Light Box
+# Generator: Trajectory of Light Box
 
 This generator has two states:
 
@@ -7,7 +7,7 @@ This generator has two states:
 
 In both states, moving the mouse changes the direction of the light, allowing you to see the box's interaction with light in real-time. Over time, it's like a long exposure photo; you can see traces of time on the box as it captures the changes in light across different moments.
 
-p5.js link: [Generator_TC](https://editor.p5js.org/DazaiStudio/full/x3nEFf6sS)
+## p5.js Link: [Generator_TC](https://editor.p5js.org/DazaiStudio/full/x3nEFf6sS)
 
 
 ![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/generator_grid1.png)
