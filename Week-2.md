@@ -1,4 +1,4 @@
-# ## Generator：Trajectory of Light Box
+# Generator：Trajectory of Light Box
 
 This generator has two states:
 
