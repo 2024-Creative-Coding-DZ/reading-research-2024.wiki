@@ -8,10 +8,11 @@ A generator that traces the path and behavior of light
 Essentail Elements:
 Light, Shadow, Time
 
-### Sketching
+### Sketch
+![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/Generator_sketch.jpg)
 
 
-
+### Generator
 This generator has two states:
 
 * Initial State: When nothing is pressed, the box appears vague and soft, like fog or a shadow. You can move the mouse to simulate light direction, affecting the appearance of the box.
