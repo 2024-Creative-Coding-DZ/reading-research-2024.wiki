@@ -26,9 +26,7 @@ In both states, moving the mouse changes the direction of the light, allowing yo
 ![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/generator_grid1.png)
 ![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/generator_grid2.png)
 
-## Play with the lighting
-![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/playwithlight_1.png)
-![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/playwithlight_2.png)
-
 
 ***
+
+# Reading Response
