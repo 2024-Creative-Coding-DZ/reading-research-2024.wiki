@@ -10,6 +10,6 @@ The artist I admire is James Turrell. His work encourages viewers to appreciate 
 
 ***
 
-## Assignment
+## Self-portrait
 ### p5.js Link: [Self-portrait](https://editor.p5js.org/DazaiStudio/full/7tLcerVCa)
 ![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/Self-portrait.png)
