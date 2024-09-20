@@ -30,3 +30,7 @@ In both states, moving the mouse changes the direction of the light, allowing yo
 ***
 
 # Reading Response
+
+### So you want to build a generator...
+
+Her advice to define what you're making and think about what makes it good or bad gave me a clear starting point for my project. I want to encourage people to play with light and observe it! I’m working with light and shadow in two states: one where the box is soft and vague, and another where it becomes vibrant and energetic. This fits with Compton’s idea of balancing randomness with structure, creating varied results within set rules. The user can move the mouse to change the light, making the interaction dynamic, which supports her point on interactivity. The changing light makes each experience unique and connects to her idea of showing the process, making the artifact feel alive and meaningful.
