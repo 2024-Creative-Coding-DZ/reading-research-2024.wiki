@@ -2,6 +2,12 @@
 ### 10 PRINT CHR$(205.5+RND(1)); : GOTO 10
 
 ### Random Number Generator
+
+* Rotating Platform (rotate with the wind)
+* Camera with Solar Panel (install on the rotating platform)
+* Wind Vane
+
+
 ![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/random1.JPG)
 ![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/random2.JPG)
 
