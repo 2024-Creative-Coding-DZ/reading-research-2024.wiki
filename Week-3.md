@@ -3,7 +3,7 @@
 
 ### Random Number Generator
 ![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/random1.JPG)
-https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/random2.JPG
+![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/random2.JPG)
 
 
 
