@@ -1,6 +1,12 @@
 ## Reading Reflection
 ### 10 PRINT CHR$(205.5+RND(1)); : GOTO 10
 
+### Random Number Generator
+![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/random1.JPG)
+https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/random2.JPG
+
+
+
 The book left a deep impression on me, especially in how such a simple line of code is connected to a rich historical context. It taught me to see code from a broader perspective—not just as a tool or language, but as a part of the technological, artistic, and scientific developments of its time.
 Coding is like a flow, guiding us to explore creativity and problem-solving, much like learning a language, math, or even artistic expression. It can lead to different outcomes depending on how we engage with it. As we become more familiar with coding, we can interpret its deeper meaning and think critically when interacting with it. For example, if we understand how Google’s algorithm works, we can see how it shapes our lives; if we know how ChatGPT is trained, we can recognize its biases and limitations, helping us avoid consuming incorrect information. So, understanding coding is like a way to interact with the world, especially in this digital era—making it both important and crucial. If we still think coding is something far away, then we can envision a world filled with more biases and misleading content.
 
