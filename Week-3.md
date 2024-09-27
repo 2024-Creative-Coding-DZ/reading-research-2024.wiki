@@ -1,12 +1,21 @@
-## Reading Reflection
-### 10 PRINT CHR$(205.5+RND(1)); : GOTO 10
+# Reading Reflection
+## 10 PRINT CHR$(205.5+RND(1)); : GOTO 10
 
-### Random Number Generator
+## Random Number Generator
 
 * Rotating Platform (rotate with the wind)
 * Camera with Solar Panel (install on the rotating platform)
-* Wind Vane
+* Wind Vane 
 
+### System 
+* When solar panel collect enough energy, camera will take a photo  
+* Wind Vane display "+" or "-" on the two side
+* When sun light at the back of the wind vane, it will create the shadow, meaning "-"
+* and wind vane display the "-"
+* times "-" and "-", then we get "+"
+* "+":1, "-":0
+* so we get 1
+ 
 
 ![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/random1.JPG)
 ![](https://github.com/2024-Creative-Coding-DZ/reading-research-2024/blob/main/random2.JPG)
