@@ -1,4 +1,4 @@
-# Clock
+# Clock & Time
 
 ## Two favorite clocks:
 * Linnaeus’s flower clock
