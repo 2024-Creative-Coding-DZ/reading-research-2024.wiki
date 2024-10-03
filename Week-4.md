@@ -5,3 +5,5 @@
 * A Study Of Time by rAndom International
 
 ### Reason
+
+These two clocks incorporate the light and shadow in their design.
