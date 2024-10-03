@@ -6,4 +6,4 @@
 
 ### Reason
 
-These two clocks incorporate the light and shadow in their design.
+These two clocks incorporate the light and shadow in their design, which gives a direct connection and imagination with the sun and day change.
