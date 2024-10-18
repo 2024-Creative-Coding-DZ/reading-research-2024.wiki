@@ -1,1 +1,4 @@
-Black Gooey Universe
+Interface Manifesto and Black Gooey Universe
+
+
+Both articles reflect on how digital interfaces are far from neutral—they are shaped by cultural, political, and racial contexts. The Interface Manifesto challenges the illusion of neutrality in interfaces, emphasizing the hidden structures of control and power they embody. Similarly, Black Gooey Universe highlights how GUI design reflects whiteness, marginalizing Blackness despite its foundational contributions to technology. Together, they call for a more critical engagement with the socio-political dynamics embedded in interface design, pushing for inclusivity and awareness.
