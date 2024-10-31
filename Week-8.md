@@ -1,0 +1,1 @@
+## On Rational, Scientific, Objective Viewpoints from Mythical, Imaginary, Impossible Standpoints
