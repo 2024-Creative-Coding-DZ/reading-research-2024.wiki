@@ -1,1 +1,3 @@
 ## On Rational, Scientific, Objective Viewpoints from Mythical, Imaginary, Impossible Standpoints
+
+Data visualization isn’t just about showing data; it’s a powerful way to tell stories. Traditional ideas about being neutral and simple are being challenged by feminist and different viewpoints. These theories say that we should include emotions and many different ways of experiencing things to make visualizations more complete and inclusive. By understanding that visualization is inherently rhetorical and embracing different perspectives, we can better communicate information and reflect the diverse viewpoints and feelings of both designers and audiences.
