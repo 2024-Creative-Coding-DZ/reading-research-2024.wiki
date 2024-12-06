@@ -1,6 +1,6 @@
 # Excavating AI
 
 
-“Excavating.AI” illuminates ethical dilemmas in AI, particularly biases and exploitation in training datasets. As a digital artist, I scrutinize my tools and work’s ethical implications. AI’s reliance on biased data mirrors broader consent and representation issues, prompting me to respect context and agency in my creative process.
+“Excavating.AI” shines a light on the tricky ethical issues in AI, especially how biases and exploitation can happen when training data is used. As a digital artist, I always take a close look at my tools and the ethical implications of my work. It’s clear that AI’s reliance on biased data is connected to bigger problems like consent and representation, so I make sure to respect the context and agency of the people I’m working with.
 
-The article challenges me to confront biases and consider how my art can challenge stereotypes. It emphasizes transparency, accountability, and ethical responsibility in tech and art. I aim to explore and expose hidden dynamics, fostering awareness about shaping our digital world.
+This article makes me think about how I can challenge stereotypes through my art. It’s important to be transparent, accountable, and responsible when it comes to tech and art. I want to explore and expose the hidden dynamics that shape our digital world, so that we can all be more aware of how we’re creating it.
