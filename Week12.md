@@ -1,7 +1,7 @@
 # Gaslighting Your Boss: Creative Experiments in Digital Sabotage
 
-Sam Lavigne’s article invites us to reimagine labor and creativity in the digital era. Lavigne’s exploration of sabotage as a political act disrupts oppressive systems. Digital artists, as critical agents exposing power dynamics in tools, can use sabotage as a form of critique.
+Sam Lavigne’s article invites us to rethink how we think about labor and creativity in the digital age. Lavigne’s idea of sabotage as a political act challenges oppressive systems. Digital artists, as important critics of power dynamics in tools, can use sabotage as a way to express their views.
 
-Historical framing of sabotage as “withdrawing efficiency” resonates with student practices, where deadlines and metrics echo workplace norms. Lavigne encourages us to resist these norms, taking time for iterative failure and creating non-commercial works.
+Remembering sabotage as “wasting time” is like how students feel when they have tight deadlines and metrics that are just like the ones in the workplace. Lavigne wants us to resist these norms, taking our time to experiment and make non-profit works.
 
-Digital sabotage intersects with our tools and mediums. As we manipulate code and pixels, we participate in systems designed for profit over creativity or freedom. Lavigne invites us to repurpose these systems, bending or breaking them to reveal biases and limitations. Glitch art and hacking aesthetics already exist in digital art, but could they serve as acts of labor critique?
+Digital sabotage is connected to the tools and mediums we use. As we play with code and pixels, we’re part of systems that are made for making money rather than being creative or free. Lavigne wants us to change these systems, bending or breaking them to show biases and limitations. Glitch art and hacking styles already exist in digital art, but could they be acts of labor criticism?
